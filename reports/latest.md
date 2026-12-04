@@ -1,4 +1,4 @@
-# GitHub 软件发现清单 · 2026-12-02
+# GitHub 软件发现清单 · 2026-12-04
 
 > 自动采集的候选项目，不是人工验证或 AI 翻译结果。请勿将 Star 数视作安全、质量或商业授权证明。
 
@@ -8,7 +8,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/affaan-m/ECC
 - 原始简介（可能是英文）：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- Star：314573；最近提交：2026-12-01T22:33:12Z
+- Star：316308；最近提交：2026-12-01T22:33:12Z
 - 主要语言：JavaScript；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -16,7 +16,7 @@
 - 类别：AI 与自动化
 - 项目链接：https://github.com/NousResearch/hermes-agent
 - 原始简介（可能是英文）：The agent that grows with you
-- Star：267531；最近提交：2026-12-02T00:56:10Z
+- Star：268246；最近提交：2026-12-04T14:08:55Z
 - 主要语言：Python；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -24,7 +24,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/DietrichGebert/ponytail
 - 原始简介（可能是英文）：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- Star：202959；最近提交：2026-11-22T02:31:58Z
+- Star：204637；最近提交：2026-11-22T02:31:58Z
 - 主要语言：JavaScript；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -32,7 +32,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/Graphify-Labs/graphify
 - 原始简介（可能是英文）：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
-- Star：155890；最近提交：2026-11-30T16:56:24Z
+- Star：156935；最近提交：2026-12-03T21:34:32Z
 - 主要语言：Python；许可证：Apache-2.0
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -40,7 +40,7 @@
 - 类别：AI 与自动化
 - 项目链接：https://github.com/Panniantong/Agent-Reach
 - 原始简介（可能是英文）：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- Star：116471；最近提交：2026-11-24T12:25:18Z
+- Star：117109；最近提交：2026-12-04T13:06:06Z
 - 主要语言：Python；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -48,7 +48,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/tt-a1i/archify
 - 原始简介（可能是英文）：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-- Star：102152；最近提交：2026-12-01T15:08:30Z
+- Star：103252；最近提交：2026-12-01T15:08:30Z
 - 主要语言：JavaScript；许可证：Apache-2.0
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -56,7 +56,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/puppeteer/puppeteer
 - 原始简介（可能是英文）：JavaScript API for Chrome and Firefox
-- Star：95931；最近提交：2026-12-01T23:32:13Z
+- Star：95941；最近提交：2026-12-03T20:15:13Z
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -64,7 +64,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/OpenHands/OpenHands
 - 原始简介（可能是英文）：🙌 OpenHands: AI-Driven Development
-- Star：94699；最近提交：2026-12-02T00:46:39Z
+- Star：94873；最近提交：2026-12-04T13:13:19Z
 - 主要语言：TypeScript；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -72,7 +72,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/Ebony-Vinyl/dsh-our-free-model
 - 原始简介（可能是英文）：在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
-- Star：92213；最近提交：2026-11-30T08:02:53Z
+- Star：94082；最近提交：2026-12-04T14:01:17Z
 - 主要语言：JavaScript；许可证：NOASSERTION
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -80,7 +80,7 @@
 - 类别：UI 与开发工具
 - 项目链接：https://github.com/rtk-ai/rtk
 - 原始简介（可能是英文）：CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- Star：88447；最近提交：2026-12-01T07:42:03Z
+- Star：88768；最近提交：2026-12-04T14:13:22Z
 - 主要语言：Rust；许可证：Apache-2.0
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -88,7 +88,7 @@
 - 类别：AI 与自动化
 - 项目链接：https://github.com/career-ops-hq/career-ops
 - 原始简介（可能是英文）：Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
-- Star：85957；最近提交：2026-12-01T16:31:36Z
+- Star：86455；最近提交：2026-12-04T14:12:49Z
 - 主要语言：JavaScript；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
 
@@ -96,6 +96,6 @@
 - 类别：AI 与自动化
 - 项目链接：https://github.com/hugohe3/ppt-master
 - 原始简介（可能是英文）：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
-- Star：81735；最近提交：2026-12-01T13:07:26Z
+- Star：82354；最近提交：2026-12-03T01:40:12Z
 - 主要语言：Python；许可证：MIT
 - 使用门槛/安全/适用性：**尚未审查，需中文简报进一步分析**。
