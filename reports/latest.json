@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:22:07.268707+00:00",
+  "generated_at": "2026-12-25T12:57:27.876945+00:00",
   "source": "GitHub Search API",
   "partial_errors": [],
   "projects": [
@@ -8,8 +8,8 @@
       "url": "https://github.com/affaan-m/ECC",
       "category": "UI 与开发工具",
       "description_original": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 326610,
-      "updated_at": "2026-12-22T11:17:20Z",
+      "stars": 328482,
+      "updated_at": "2026-12-23T12:51:01Z",
       "license": "MIT",
       "homepage": "https://ecc.tools",
       "language": "JavaScript"
@@ -19,8 +19,8 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "category": "AI 与自动化",
       "description_original": "The agent that grows with you",
-      "stars": 275379,
-      "updated_at": "2026-12-22T13:21:44Z",
+      "stars": 276114,
+      "updated_at": "2026-12-25T12:51:14Z",
       "license": "NOASSERTION",
       "homepage": "https://hermesagent.com",
       "language": "Python"
@@ -30,7 +30,7 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "category": "UI 与开发工具",
       "description_original": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 218094,
+      "stars": 219542,
       "updated_at": "2026-12-14T17:44:57Z",
       "license": "MIT",
       "homepage": "https://ponytail.dev",
@@ -41,8 +41,8 @@
       "url": "https://github.com/Graphify-Labs/graphify",
       "category": "UI 与开发工具",
       "description_original": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 163802,
-      "updated_at": "2026-12-20T21:13:47Z",
+      "stars": 164829,
+      "updated_at": "2026-12-23T23:33:17Z",
       "license": "Apache-2.0",
       "homepage": "graphify.com",
       "language": "Python"
@@ -52,8 +52,8 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "category": "AI 与自动化",
       "description_original": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 122882,
-      "updated_at": "2026-12-22T08:47:46Z",
+      "stars": 123559,
+      "updated_at": "2026-12-24T13:38:02Z",
       "license": "MIT",
       "homepage": "https://agent-reach.ai",
       "language": "Python"
@@ -63,8 +63,8 @@
       "url": "https://github.com/tt-a1i/archify",
       "category": "UI 与开发工具",
       "description_original": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 113228,
-      "updated_at": "2026-12-22T13:20:30Z",
+      "stars": 114010,
+      "updated_at": "2026-12-25T03:05:38Z",
       "license": "Apache-2.0",
       "homepage": "https://archify.si",
       "language": "JavaScript"
@@ -74,8 +74,8 @@
       "url": "https://github.com/OpenHands/OpenHands",
       "category": "UI 与开发工具",
       "description_original": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96108,
-      "updated_at": "2026-12-22T12:03:07Z",
+      "stars": 96341,
+      "updated_at": "2026-12-25T11:33:28Z",
       "license": "MIT",
       "homepage": "https://openhands.dev",
       "language": "TypeScript"
@@ -85,8 +85,8 @@
       "url": "https://github.com/puppeteer/puppeteer",
       "category": "UI 与开发工具",
       "description_original": "JavaScript API for Chrome and Firefox",
-      "stars": 95985,
-      "updated_at": "2026-12-22T13:19:14Z",
+      "stars": 95997,
+      "updated_at": "2026-12-25T12:47:06Z",
       "license": "Apache-2.0",
       "homepage": "https://pptr.dev",
       "language": "TypeScript"
@@ -96,8 +96,8 @@
       "url": "https://github.com/rtk-ai/rtk",
       "category": "UI 与开发工具",
       "description_original": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 90735,
-      "updated_at": "2026-12-18T16:20:16Z",
+      "stars": 91124,
+      "updated_at": "2026-12-23T13:50:08Z",
       "license": "Apache-2.0",
       "homepage": "https://www.rtk-ai.app",
       "language": "Rust"
@@ -107,33 +107,33 @@
       "url": "https://github.com/career-ops-hq/career-ops",
       "category": "AI 与自动化",
       "description_original": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 90021,
-      "updated_at": "2026-12-22T13:18:27Z",
+      "stars": 90562,
+      "updated_at": "2026-12-24T19:29:32Z",
       "license": "MIT",
       "homepage": "https://career-ops.org",
       "language": "JavaScript"
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "AI 与自动化",
+      "description_original": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "stars": 87494,
+      "updated_at": "2026-12-25T06:28:21Z",
+      "license": "MIT",
+      "homepage": "",
+      "language": "Python"
     },
     {
       "name": "hugohe3/ppt-master",
       "url": "https://github.com/hugohe3/ppt-master",
       "category": "AI 与自动化",
       "description_original": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "stars": 86231,
-      "updated_at": "2026-12-22T12:01:49Z",
+      "stars": 86843,
+      "updated_at": "2026-12-24T13:44:15Z",
       "license": "MIT",
       "homepage": "https://hugohe3.github.io/ppt-master-examples/",
       "language": "Python"
-    },
-    {
-      "name": "hoppscotch/hoppscotch",
-      "url": "https://github.com/hoppscotch/hoppscotch",
-      "category": "UI 与开发工具",
-      "description_original": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-      "stars": 81198,
-      "updated_at": "2026-12-14T13:53:22Z",
-      "license": "MIT",
-      "homepage": "https://hoppscotch.io",
-      "language": "TypeScript"
     }
   ]
 }
